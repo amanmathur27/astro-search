@@ -113,41 +113,41 @@ The library provides 5 tool declarations via `TOOL_DECLARATIONS`:
 ## Live Source Availability & Health
 
 <!-- START_SOURCE_HEALTH_TABLE -->
-**Last Automated Check:** `2026-12-10 21:58 UTC` | **Overall Health:** 🟡 **Degraded** (25/31 sources healthy, `80.6%`)
+**Last Automated Check:** `2026-12-11 22:53 UTC` | **Overall Health:** 🟡 **Degraded** (26/31 sources healthy, `83.9%`)
 
 | Source | Type | Status | HTTP | Details | Freshness |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **The Astronomer's Telegram** | `RSS` | 🟢 OK | `200` | 10 entries | 6h ago |
-| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 5h ago |
+| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 3h ago |
 | **NASA Science** | `RSS` | 🟡 Review | `200` | 0 entries | - |
-| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 28h ago |
-| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 1153h ago |
-| **NASA Space Station** | `RSS` | 🟢 OK | `200` | 10 entries | 2h ago |
-| **ESA News** | `RSS` | 🟢 OK | `200` | 15 entries | 12h ago |
-| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 13h ago |
-| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 35h ago |
-| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2410h ago |
-| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 0h ago |
-| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 2h ago |
-| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 9h ago |
-| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 0h ago |
-| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 9h ago |
-| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 9h ago |
-| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 9h ago |
+| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 53h ago |
+| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 1178h ago |
+| **NASA Space Station** | `RSS` | 🟢 OK | `200` | 10 entries | 4h ago |
+| **ESA News** | `RSS` | 🟢 OK | `200` | 15 entries | 37h ago |
+| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 38h ago |
+| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 5h ago |
+| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2435h ago |
+| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 1h ago |
+| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 5h ago |
+| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 6h ago |
+| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 8h ago |
+| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 11h ago |
+| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 11h ago |
+| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 17h ago |
 | **New Scientist Space** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 4h ago |
-| **arXiv astro-ph Recent** | `RSS` | 🟢 OK | `200` | 157 entries | 16h ago |
-| **SpaceNews** | `RSS` | 🟢 OK | `200` | 14 entries | 6h ago |
-| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 32h ago |
-| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 72h ago |
-| **Keck Observatory** | `RSS` | 🟢 OK | `200` | 10 entries | 5h ago |
+| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 3h ago |
+| **arXiv astro-ph Recent** | `RSS` | 🟢 OK | `200` | 188 entries | 17h ago |
+| **SpaceNews** | `RSS` | 🟢 OK | `200` | 12 entries | 31h ago |
+| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 57h ago |
+| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 97h ago |
+| **Keck Observatory** | `RSS` | 🟢 OK | `200` | 10 entries | 30h ago |
 | **SpaceDaily** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **The Space Review** | `RSS` | 🟢 OK | `200` | 768 entries | 81h ago |
+| **The Space Review** | `RSS` | 🟢 OK | `200` | 768 entries | 106h ago |
 | **NASA APOD API** | `API` | 🔴 Fail | `-` | API Online | - |
 | **NASA DONKI CME API** | `API` | 🟢 OK | `200` | API Online | - |
 | **NOAA SWPC Kp 1-minute** | `API` | 🟢 OK | `200` | API Online | - |
 | **arXiv Astronomy API** | `API` | 🟢 OK | `200` | API Online | - |
-| **Open Notify ISS Position** | `API` | 🔴 Fail | `-` | API Online | - |
+| **Open Notify ISS Position** | `API` | 🟢 OK | `200` | API Online | - |
 <!-- END_SOURCE_HEALTH_TABLE -->
 
 ## License
