@@ -113,36 +113,36 @@ The library provides 5 tool declarations via `TOOL_DECLARATIONS`:
 ## Live Source Availability & Health
 
 <!-- START_SOURCE_HEALTH_TABLE -->
-**Last Automated Check:** `2026-12-16 16:43 UTC` | **Overall Health:** 🟡 **Degraded** (24/31 sources healthy, `77.4%`)
+**Last Automated Check:** `2026-12-17 12:24 UTC` | **Overall Health:** 🟡 **Degraded** (25/31 sources healthy, `80.6%`)
 
 | Source | Type | Status | HTTP | Details | Freshness |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **The Astronomer's Telegram** | `RSS` | 🟢 OK | `200` | 10 entries | 14h ago |
-| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 3h ago |
+| **The Astronomer's Telegram** | `RSS` | 🟢 OK | `200` | 10 entries | 33h ago |
+| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 7h ago |
 | **NASA Science** | `RSS` | 🟡 Review | `200` | 0 entries | - |
-| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 167h ago |
-| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 97h ago |
-| **NASA Space Station** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **ESA News** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 152h ago |
-| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 47h ago |
-| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2549h ago |
-| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 0h ago |
-| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 19h ago |
-| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 4h ago |
-| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 0h ago |
-| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 4h ago |
-| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 4h ago |
-| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 4h ago |
+| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 18h ago |
+| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 117h ago |
+| **NASA Space Station** | `RSS` | 🟢 OK | `200` | 10 entries | 16h ago |
+| **ESA News** | `RSS` | 🟢 OK | `200` | 15 entries | 70h ago |
+| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 172h ago |
+| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 67h ago |
+| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2569h ago |
+| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 11h ago |
+| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 14h ago |
+| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 0h ago |
+| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 3h ago |
+| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 24h ago |
+| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 24h ago |
+| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 24h ago |
 | **New Scientist Space** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 23h ago |
-| **arXiv astro-ph Recent** | `RSS` | 🟢 OK | `200` | 207 entries | 11h ago |
-| **SpaceNews** | `RSS` | 🟢 OK | `200` | 8 entries | 1h ago |
-| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 171h ago |
-| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 211h ago |
-| **Keck Observatory** | `RSS` | 🟢 OK | `200` | 10 entries | 144h ago |
+| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 19h ago |
+| **arXiv astro-ph Recent** | `RSS` | 🟢 OK | `200` | 179 entries | 7h ago |
+| **SpaceNews** | `RSS` | 🟢 OK | `200` | 9 entries | 17h ago |
+| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 191h ago |
+| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 230h ago |
+| **Keck Observatory** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
 | **SpaceDaily** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **The Space Review** | `RSS` | 🟢 OK | `200` | 774 entries | 52h ago |
+| **The Space Review** | `RSS` | 🟢 OK | `200` | 774 entries | 72h ago |
 | **NASA APOD API** | `API` | 🔴 Fail | `-` | API Online | - |
 | **NASA DONKI CME API** | `API` | 🟢 OK | `200` | API Online | - |
 | **NOAA SWPC Kp 1-minute** | `API` | 🟢 OK | `200` | API Online | - |
