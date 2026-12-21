@@ -1,6 +1,6 @@
 # AstroSearch v2.1 — free astronomy search engine (Python library)
 
-![Source Status](https://img.shields.io/badge/Source_Availability-Degraded-yellow?style=flat-square)
+![Source Status](https://img.shields.io/badge/Source_Availability-Disrupted-red?style=flat-square)
 [![Tests](https://img.shields.io/badge/Tests-568%20Passing-success?style=flat-square)](https://github.com/amanmathur27/astro-search)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple?style=flat-square)](LICENSE)
@@ -113,40 +113,40 @@ The library provides 5 tool declarations via `TOOL_DECLARATIONS`:
 ## Live Source Availability & Health
 
 <!-- START_SOURCE_HEALTH_TABLE -->
-**Last Automated Check:** `2026-12-20 11:40 UTC` | **Overall Health:** 🟡 **Degraded** (24/31 sources healthy, `77.4%`)
+**Last Automated Check:** `2026-12-21 14:17 UTC` | **Overall Health:** 🔴 **Disrupted** (23/31 sources healthy, `74.2%`)
 
 | Source | Type | Status | HTTP | Details | Freshness |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **The Astronomer's Telegram** | `RSS` | 🟢 OK | `200` | 10 entries | 7h ago |
-| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 6h ago |
+| **The Astronomer's Telegram** | `RSS` | 🟢 OK | `200` | 10 entries | 15h ago |
+| **NASA News** | `RSS` | 🟢 OK | `200` | 10 entries | 9h ago |
 | **NASA Science** | `RSS` | 🟡 Review | `200` | 0 entries | - |
-| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 89h ago |
-| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 188h ago |
-| **NASA Space Station** | `RSS` | 🟢 OK | `200` | 10 entries | 40h ago |
-| **ESA News** | `RSS` | 🟢 OK | `200` | 15 entries | 46h ago |
-| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 48h ago |
-| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 66h ago |
-| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2640h ago |
-| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 13h ago |
-| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 20h ago |
-| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 23h ago |
-| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 2h ago |
-| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 46h ago |
-| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 75h ago |
-| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 75h ago |
+| **JPL News** | `RSS` | 🟢 OK | `200` | 100 entries | 116h ago |
+| **NASA Artemis** | `RSS` | 🟢 OK | `200` | 10 entries | 215h ago |
+| **NASA Space Station** | `RSS` | 🟢 OK | `200` | 10 entries | 2h ago |
+| **ESA News** | `RSS` | 🟢 OK | `200` | 15 entries | 73h ago |
+| **ESO** | `RSS` | 🟢 OK | `200` | 10 entries | 75h ago |
+| **NRAO** | `RSS` | 🟢 OK | `200` | 10 entries | 93h ago |
+| **Royal Astronomical Society** | `RSS` | 🟡 Review | `200` | 10 entries | 2667h ago |
+| **Phys.org** | `RSS` | 🟢 OK | `200` | 30 entries | 0h ago |
+| **Universe Today** | `RSS` | 🟢 OK | `200` | 20 entries | 17h ago |
+| **EarthSky** | `RSS` | 🟢 OK | `200` | 10 entries | 2h ago |
+| **Astronomy Magazine** | `RSS` | 🟢 OK | `200` | 10 entries | 0h ago |
+| **ScienceDaily Astronomy** | `RSS` | 🟢 OK | `200` | 60 entries | 3h ago |
+| **ScienceDaily Astrophysics** | `RSS` | 🟢 OK | `200` | 60 entries | 3h ago |
+| **ScienceDaily Space** | `RSS` | 🟢 OK | `200` | 60 entries | 48h ago |
 | **New Scientist Space** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 40h ago |
-| **arXiv astro-ph Recent** | `RSS` | 🟡 Review | `200` | 0 entries | - |
-| **SpaceNews** | `RSS` | 🟢 OK | `200` | 11 entries | 65h ago |
-| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 67h ago |
-| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 302h ago |
+| **AAS Nova** | `RSS` | 🟢 OK | `200` | 600 entries | 66h ago |
+| **arXiv astro-ph Recent** | `RSS` | 🟢 OK | `200` | 175 entries | 9h ago |
+| **SpaceNews** | `RSS` | 🟢 OK | `200` | 11 entries | 91h ago |
+| **Centauri Dreams** | `RSS` | 🟢 OK | `200` | 10 entries | 93h ago |
+| **Science News Space** | `RSS` | 🟢 OK | `200` | 20 entries | 328h ago |
 | **Keck Observatory** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
 | **SpaceDaily** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
-| **The Space Review** | `RSS` | 🟢 OK | `200` | 774 entries | 143h ago |
+| **The Space Review** | `RSS` | 🔴 Fail | `-` | 0 entries | - |
 | **NASA APOD API** | `API` | 🔴 Fail | `-` | API Online | - |
 | **NASA DONKI CME API** | `API` | 🟢 OK | `200` | API Online | - |
 | **NOAA SWPC Kp 1-minute** | `API` | 🟢 OK | `200` | API Online | - |
-| **arXiv Astronomy API** | `API` | 🟢 OK | `200` | API Online | - |
+| **arXiv Astronomy API** | `API` | 🔴 Fail | `-` | API Online | - |
 | **Open Notify ISS Position** | `API` | 🟢 OK | `200` | API Online | - |
 <!-- END_SOURCE_HEALTH_TABLE -->
 
